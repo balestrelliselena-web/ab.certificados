@@ -147,14 +147,19 @@ a.hit-area {
   text-align: center;
 }
 
-.brand-logo { object-fit: contain; }
-#inicio > .layer-7 { top: 92px; height: 160px; width: 240px; }
-#companias > .layer-46 { width: 135px; }
-
-/* A narrow white edge keeps the RedPas signature readable. */
-#integrante-redpas {
-  text-shadow: -1px 0 #fff, 1px 0 #fff, 0 -1px #fff, 0 1px #fff;
+.brand-logo {
+  object-fit: contain;
+  border-radius: 50%;
 }
-#inicio .layer-21 {
-  filter: drop-shadow(0 0 1px #fff) drop-shadow(0 0 1px #fff);
+#inicio > .layer-7 { top: 92px; height: 160px; width: 160px; }
+#companias > .layer-46 { width: 94px; }
+
+/* Outline both the RedPas lettering and its emblem. */
+#integrante-redpas {
+  paint-order: stroke fill;
+  -webkit-text-stroke: 2px #fff;
+}
+#inicio :is(.layer-20, .layer-21) {
+  filter: drop-shadow(-1px 0 #fff) drop-shadow(1px 0 #fff)
+          drop-shadow(0 -1px #fff) drop-shadow(0 1px #fff);
 }
