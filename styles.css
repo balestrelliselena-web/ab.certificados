@@ -163,3 +163,8 @@ a.hit-area {
   filter: drop-shadow(-1px 0 #fff) drop-shadow(1px 0 #fff)
           drop-shadow(0 -1px #fff) drop-shadow(0 1px #fff);
 }
+
+#companias .brand-logo {
+  padding: 10px;
+  border-radius: 0;
+}
